@@ -1,7 +1,7 @@
 {
   "name": "@dephub/is",
   "type": "module",
-  "version": "2.0.1",
+  "version": "2.0.0",
   "description": "A lightweight runtime type guard library for JavaScript & TypeScript",
   "types": "./dist/index.d.ts",
   "main": "./dist/index.js",
