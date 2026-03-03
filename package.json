@@ -1,0 +1,71 @@
+{
+  "name": "@dephub/is",
+  "type": "module",
+  "version": "2.0.0",
+  "description": "A lightweight runtime type guard library for JavaScript & TypeScript",
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "scripts": {
+    "prepublishOnly": "pnpm clean && pnpm check-types && pnpm test && pnpm build && pnpm lint",
+    "release": "pnpm publish",
+    "docs": "lineo md 'src/**/*.ts' --outFile code.md --outDir temp",
+    "check-types": "tsc --noEmit --skipLibCheck",
+    "test": "echo src/**/*.test.ts",
+    "lint": "eslint . --fix --max-warnings 0",
+    "fmt": "prettier --write .",
+    "clean": "rm -rf dist",
+    "build": "vite build",
+    "dev": "vite build -w"
+  },
+  "keywords": [
+    "type",
+    "guard",
+    "type-guard",
+    "typescript",
+    "runtime",
+    "validation",
+    "is",
+    "check",
+    "js",
+    "javascript",
+    "ts",
+    "primitive",
+    "object",
+    "array"
+  ],
+  "author": {
+    "name": "Estarlin R",
+    "email": "dev@estarlincito.com",
+    "url": "https://estarlincito.com"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "dist"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/dephub-js/is#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dephub-js/is.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dephub-js/is/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "packageManager": "pnpm@10.30.3",
+  "devDependencies": {
+    "@dephub/eslint-ts": "^1.0.2",
+    "@dephub/glob": "^1.0.2",
+    "@dephub/path": "^1.0.2",
+    "@types/node": "^25.3.3",
+    "eslint": "^10.0.2",
+    "prettier": "^3.8.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-dts": "^4.5.4"
+  }
+}
