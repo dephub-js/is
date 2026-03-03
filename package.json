@@ -1,7 +1,7 @@
 {
   "name": "@dephub/is",
   "type": "module",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "A lightweight runtime type guard library for JavaScript & TypeScript",
   "types": "./dist/index.d.ts",
   "main": "./dist/index.js",
@@ -10,7 +10,7 @@
     "release": "pnpm publish",
     "docs": "lineo md 'src/**/*.ts' --outFile code.md --outDir temp",
     "check-types": "tsc --noEmit --skipLibCheck",
-    "test": "echo src/**/*.test.ts",
+    "test": "tsx --test \"src/**/*.test.ts\" && echo $SHELL",
     "lint": "eslint . --fix --max-warnings 0",
     "fmt": "prettier --write .",
     "clean": "rm -rf dist",
