@@ -1,7 +1,7 @@
-import type { TypeOf } from '@/core/utilities/types.js';
+import type { TypeOf } from '#/core/utilities/types.ts';
 
-import { function as function_ } from '@/core/advances/function.js';
-import { object } from '@/core/advances/object.js';
+import { function as function_ } from '#/core/advances/function.ts';
+import { object } from '#/core/advances/object.ts';
 
 /**
  * Type guard that checks whether a value is a thenable (an object with a callable `then` method).

@@ -1,2 +1,2 @@
-export * as is from './core/index.js';
-export * from './core/index.js';
+export * as is from './core/index.ts';
+export * from './core/index.ts';

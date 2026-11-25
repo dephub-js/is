@@ -1,2 +1,2 @@
-export * from '@/core/advances/index.js';
-export * from '@/core/primitives/index.js';
+export * from '#/core/advances/index.ts';
+export * from '#/core/primitives/index.ts';

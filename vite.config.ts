@@ -1,6 +1,6 @@
 /* eslint-disable perfectionist/sort-objects */
 import { glob } from '@dephub/glob';
-import { cwd } from '@dephub/path';
+import { useCwd } from '@dephub/path';
 import { defineConfig } from 'vite';
 import dts from 'vite-plugin-dts';
 
@@ -10,7 +10,7 @@ const entry = await glob(['src/**/*.ts', '!src/**/*.test.ts'], {
 
 const dtsPlugin = dts({
   entryRoot: 'src',
-  outDir: 'dist',
+  outDirs: 'dist',
   tsconfigPath: './tsconfig.json',
   exclude: ['vite.config.ts', 'src/cli.ts', 'src/**/*.test.ts'],
 });
@@ -23,7 +23,7 @@ export default defineConfig({
     },
     target: 'esnext',
     reportCompressedSize: true,
-    minify: 'esbuild',
+
     emptyOutDir: true,
 
     rollupOptions: {
@@ -42,7 +42,7 @@ export default defineConfig({
   plugins: [dtsPlugin],
   resolve: {
     alias: {
-      '@': cwd('src'),
+      '#': useCwd('src'),
     },
   },
 });

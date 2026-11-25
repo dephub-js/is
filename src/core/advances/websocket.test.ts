@@ -1,7 +1,7 @@
 import { equal } from 'node:assert';
 import { test } from 'node:test';
 
-import { webSocket } from './websocket.js';
+import { webSocket } from './websocket.ts';
 
 await test('Websocket', () => {
   const ws = new WebSocket('wss://echo.websocket.org');

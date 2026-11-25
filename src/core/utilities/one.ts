@@ -1,8 +1,8 @@
 /* eslint-disable security/detect-object-injection */
 /* eslint-disable import-x/namespace */
-import type { TypeName, TypeOf } from './types.js';
+import type { TypeName, TypeOf } from './types.ts';
 
-import * as checkers from './checkers.js';
+import * as checkers from './checkers.ts';
 
 /**
  * Returns `true` if the value matches **any** of the specified types.

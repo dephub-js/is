@@ -1,6 +1,6 @@
-import * as advances from '@/core/advances/index.js';
+import * as advances from '#/core/advances/index.ts';
 
-import type { Advance } from './types.js';
+import type { Advance } from './types.ts';
 
 /**
  * Type guard that checks whether a value matches any advanced JavaScript type.

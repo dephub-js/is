@@ -1,6 +1,6 @@
-import type { TypeOf } from '@/core/utilities/types.js';
+import type { TypeOf } from '#/core/utilities/types.ts';
 
-import { object } from './object.js';
+import { object } from './object.ts';
 
 /**
  * Type guard that checks if a value is a plain record/object literal (`{}` or `new Object()`).

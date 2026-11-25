@@ -1,6 +1,6 @@
-import type { TypeOf } from '@/core/utilities/types.js';
+import type { TypeOf } from '#/core/utilities/types.ts';
 
-import { thenable } from './thenable.js';
+import { thenable } from './thenable.ts';
 
 /**
  * Type guard that checks whether a value behaves like a Promise.

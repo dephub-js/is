@@ -1,3 +1,3 @@
-export * from './advances/index.js';
-export * from './primitives/index.js';
-export * from './utilities/index.js';
+export * from './advances/index.ts';
+export * from './primitives/index.ts';
+export * from './utilities/index.ts';

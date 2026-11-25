@@ -1,6 +1,6 @@
-import type { TypeName } from './types.js';
+import type { TypeName } from './types.ts';
 
-import * as checkers from './checkers.js';
+import * as checkers from './checkers.ts';
 
 /**
  * Determines the specific runtime type of a value.

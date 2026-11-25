@@ -1,4 +1,4 @@
-import type { TypeOf } from '@/core/utilities/types.js';
+import type { TypeOf } from '#/core/utilities/types.ts';
 
 /**
  * Type guard that checks if a value is an instance of `Blob`.

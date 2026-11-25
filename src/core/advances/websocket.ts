@@ -1,4 +1,4 @@
-import type { TypeOf } from '@/core/utilities/types.js';
+import type { TypeOf } from '#/core/utilities/types.ts';
 
 /**
  * Type guard that checks whether a value is a `WebSocket` instance.

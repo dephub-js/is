@@ -1,6 +1,6 @@
-import * as primitives from '@/core/primitives/index.js';
+import * as primitives from '#/core/primitives/index.ts';
 
-import type { Primtive } from './types.js';
+import type { Primtive } from './types.ts';
 
 /**
  * Type guard that checks whether a value is a JavaScript primitive.
