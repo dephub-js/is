@@ -14,9 +14,18 @@ import { object } from './object.ts';
  *     maybe.someProp; // TypeScript knows it's a record
  *   }
  */
-export const record = (value: unknown): value is TypeOf<'record'> => {
-  if (!object(value)) return false;
-  const proto = Object.getPrototypeOf(value);
+export function record(value: unknown): value is TypeOf<'record'> {
+  if (object(value) === false) return false;
 
-  return proto === null || proto === Object.prototype;
-};
+  const ctor = value.constructor;
+  if (ctor === undefined) return true;
+  if (typeof ctor !== 'function') return true;
+
+  const prot = ctor.prototype;
+  if (object(prot) === false) return false;
+
+  if (Object.prototype.hasOwnProperty.call(prot, 'isPrototypeOf') === false) {
+    return false;
+  }
+  return true;
+}
